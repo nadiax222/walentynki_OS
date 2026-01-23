@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- ustalenie wielkości strony -->
+    <title>Be My Valentine</title>
+    <link rel="stylesheet" href="css/StyleSheet1.css" /> <!-- DODAĆ FOLDER css!-->
+</head>
+<body>
+    <div id="valentineQuestion"><b>Will you be my valentine Oli?</b></div>
+    <button class="answerButton" onclick="location.href='HTMLPage2.html'">
+        Yes
+    </button>
+    <button class="answerButton" id="noButton">
+        NO
+    </button>
+    <br />
+    <img src="cat.gif" alt="cat asking question" class="responsive" /> <!-- gif w folderze -->
+    <!-- js -->
+    <script>
+        const noButton = document.getElementById("noButton");
+        const yesButton = document.querySelector(
+            'button[onclick*="HTMLPage2.html"]'
+        );
+
+        noButton.addEventListener("mouseover", function () {
+            // uciekanie
+            const x = Math.random() * (window.innerWidth - noButton.offsetWidth);
+            const y = Math.random() * (window.innerHeight - noButton.offsetHeight);
+
+            noButton.style.left = x + "px";
+            noButton.style.top = y + "px";
+
+            // powiększanie YES
+            const currentFontSize = parseInt(
+                window.getComputedStyle(yesButton).fontSize
+            );
+            yesButton.style.fontSize = currentFontSize + 5 + "px";
+        });
+    </script>
+</body>
+</html>
