@@ -282,4 +282,17 @@ body {
     }
 }
 
+@media (max-width: 768px) {
+
+    #thankyou {
+        font-size: 28px;
+        margin-bottom: 0 16px;
+        margin-bottom: 1.5rem;
+    }
+    .flower__glass {
+        height: 40vmin;
+    }
+    .flower__line {
+        bottom: 0;
+    })
 }
