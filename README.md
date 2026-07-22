@@ -121,14 +121,6 @@ While creating this project, I practised how to:
 - organise files in a small web project,
 - publish a website using GitHub Pages.
 
-## Live Website
-
-The project is available on GitHub Pages:
-
-```text
-https://nadiax222.github.io/Valentinesday_gf/
-```
-
 ## Status
 
 This is a beginner-friendly front-end project created for learning purposes.
